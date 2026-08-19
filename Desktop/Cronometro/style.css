@@ -1,0 +1,46 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 10px;  
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(228, 223, 225);
+}
+h1{
+    text-align: center;
+     margin-top: 50px; 
+    font-size: 40px;
+    color:rgb(214, 50, 9);
+}
+
+    h2{
+        text-align: center;
+        font-size: 50px;
+    }
+#btnativar{
+    background-color: green;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 12px;
+     margin-top: 1px; 
+     border:2px solid black;
+
+}
+#iddesativar {
+    background-color: rgb(253, 237, 4);
+    width: 5rem;
+    height: 5rem;
+   border-radius: 12px;
+    margin-top: -30px ;
+    border:2px solid black;
+
+}
+
+#reset {
+    background-color: rgb(240, 15, 8);
+    width: 5rem;
+    height: 5rem;
+   border-radius: 12px;
+   border:2px solid black;
+
+}
